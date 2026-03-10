@@ -13,6 +13,14 @@
             border: none;
             border-radius: 8px;
         }
+
+        .inputFild {
+            background-color: skyblue;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: none;
+        }
     </style>
 </head>
 <body>
@@ -31,6 +39,21 @@
 
      </div>
 
+
+     <!-- . Handling Keyboard Events (keydown and keyup -->
+
+    <input class="inputFild" id="inputFild" type="text" name="" >
+    <p id="inputMessage"></p>
+
     <script src="events.js"></script>
+    <script>
+        const inputFild = document.getElementById('inputFild');
+        const inputMessage = document.getElementById('inputMessage');
+
+        inputFild.addEventListener('keydown', (event) =>{
+
+            inputMessage.innerText =` You pressed: ${event.key}`
+        })
+    </script>
 </body>
 </html>

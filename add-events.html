@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adding Event Listeners to Elements:</title>
+</head>
+<body>
+    <h1>Adding Event Listeners to Elements:</h1>
+    <div>
+        <button id="eventButton">click ME</button>
+        <p id="eventMessage"></p>
+    </div>
+</body>
+</html>
+
+<script>
+    const eventButton = document.getElementById('eventButton');
+    const eventMessage = document.getElementById('eventMessage');
+
+    eventButton.addEventListener('click', () => { 
+        eventMessage.innerText = 'Event listener tiggered'
+    })
+
+    setTimeout(() => {
+        eventButton.removeEventListener('click', () => {
+        })
+        eventButton.innerText = 'listener removed'
+        eventButton.style.backgroundColor = 'lightgreen'
+        eventButton.style.padding = '12px'
+        eventButton.style.borderRadius = '8px'
+    }, 5000);
+</script>
